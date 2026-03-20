@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Nano Banana Studio",
+  "description": "An application to retouch, restore, colorize, and animate old photos using Gemini AI models. Upload a photo, apply various prompts, compare results, and save the best version.",
+  "requestFramePermissions": []
+}
